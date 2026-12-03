@@ -128,7 +128,7 @@ class QueryController @Inject() (
   private def queryBothEnvironments(params: Map[String, Seq[String]])(using HeaderCarrier): Future[Result] = {
     def hasParam: ParamName => Boolean = hasParameter(params)
     def isPaginatedQuery: Boolean      = hasParam(ParamName.PageNbr) || hasParam(ParamName.PageSize)
-    def isSingleAppQuery: Boolean      = hasParam(ParamName.ApplicationId) || hasParam(ParamName.ClientId) || hasParam(ParamName.ServerToken)
+    def isSingleAppQuery: Boolean      = hasParam(ParamName.ApplicationId) || hasParam(ParamName.ClientId)
 
     def handleFailure(response: HttpResponse): Result = {
       logger.warn(s"Error occurred in Third Party Orchestrater calling one query endpoint: ${response.status} ${response.body}")

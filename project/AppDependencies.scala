@@ -1,11 +1,11 @@
 import sbt.*
 
 object AppDependencies {
-  private val bootstrapVersion    = "10.8.0"
+  private val bootstrapVersion    = "10.9.0"
 
   private val commonDomainVersion    = "1.4.0"
   private val appEventVersion        = "1.3.0"
-  private val appDomainVersion       = "1.6.0"
+  private val appDomainVersion       = "1.8.0"
   private val tpdDomainVersion       = "1.3.0"
 
 
